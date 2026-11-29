@@ -55,7 +55,7 @@ An interactive Excel dashboard built from 126 furniture order records (27 July t
 |---|---|
 | `MISUO_Dashboard.svg` | Screenshot of the Excel **Dashboard** sheet: Total Sales 1,029,330, Total Orders 126, Average Selling Price 10,261, On Time Delivery Rate 56% on time and 44% late, with charts for sales by platform, delivery status, orders by area, best seller and best colour sold. |
 
-The Excel workbook is not in this folder because its order sheet holds customer names and addresses. The screenshot shows no personal data.
+The workbook is not included because it contains customer data.
 
 ## 👤 Author
 
