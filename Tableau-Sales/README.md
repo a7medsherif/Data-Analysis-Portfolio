@@ -2,6 +2,8 @@
 
 A Tableau dashboard built from a sales sheet of 2,823 sales lines (6 January 2003 to 31 May 2005). It compares sales across countries, deal sizes, product lines and years.
 
+![Tableau sales dashboard](Tableau_Dashboard.svg)
+
 ---
 
 ## 🎯 Business Questions
@@ -36,6 +38,12 @@ Sales are concentrated in Classic Cars, the USA and medium deals.
 - **Sales analytics** (country, deal size, product line and yearly trend)
 
 ---
+
+## 📁 Files in this folder
+
+| File | What it is |
+|---|---|
+| `Tableau_Dashboard.svg` | Screenshot of the Tableau sales dashboard: Total Sales 10,032,629, Total Orders 2,823, AOV 3,554, 92 customers, USA the top country at 3,627,983 and Classic Cars the top product line at 3,919,616. |
 
 ## 👤 Author
 
