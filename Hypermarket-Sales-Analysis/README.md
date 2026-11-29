@@ -83,5 +83,5 @@ A relational model built around two fact tables and five dimension tables:
 
 ## 👤 Author
 
-**Ahmed Sherif** – Aspiring Data Analyst
-🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-2465382a6) | 💻 [GitHub](https://github.com/a7medsherif)
+**Ahmed Sherif** – Junior Data Analyst, Cairo
+🌐 [Portfolio](https://portfolio-ten-dun-3thjhixm23.vercel.app) | 🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-2465382a6) | 💻 [GitHub](https://github.com/a7medsherif)
