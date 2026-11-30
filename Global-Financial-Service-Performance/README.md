@@ -24,7 +24,7 @@ I started with two raw tables, `Services_data` and `Branch_data`, and prepared t
 3. **Clean view.** Built `V_FACT_SERVICE_ANALYSIS`, which joins services to branches (`LEFT JOIN` on `branch_id`), so every service carries its `COUNTRY` and `REGION`.
 4. **Date type.** Converted `SERVICE_DATE` to a proper `DATE` with `CONVERT(DATE, SERVICE_DATE, 103)`.
 
-![SQL script](SQL-Script.jpg)
+![SQL script](SQL-Script.jpg.jpeg)
 
 ---
 
@@ -33,7 +33,7 @@ I started with two raw tables, `Services_data` and `Branch_data`, and prepared t
 I imported the view, checked in Power Query that nothing was missing, built a Calendar table and a dedicated `_Measures` table with the DAX measures, and designed the report with one accent color, clean KPI cards and a highlight on the top performer.
 
 ### Overview page
-![Overview](Overview.png)
+![Overview](Overview.png.jpeg)
 
 - **KPI cards:** Total Revenue 195M, Total Hours 217K, Avg Hourly Rate, Total Clients 4K.
 - **Total Revenue by Country:** United Kingdom 74M, United States 49M, China 49M, Nigeria 24M.
@@ -42,7 +42,7 @@ I imported the view, checked in Power Query that nothing was missing, built a Ca
 - **Slicers:** Region, Country, Department, Month.
 
 ### What If page
-![What If](What-If.png)
+![What If](What-If.png.jpeg)
 
 - An **Hourly Rate Increase** slider (a What If parameter) tests a higher hourly rate.
 - **Project Revenue** is the revenue after the increase. **Extra Revenue** = `[Project Revenue] - [Total Revenue]`, so it starts at 0 and shows only the gain.
@@ -86,8 +86,8 @@ I imported the view, checked in Power Query that nothing was missing, built a Ca
 | File | Description |
 |------|-------------|
 | `V_FACT_SERVICE_ANALYSIS.sql` | Data checks and the clean view |
-| `Overview.png`, `What-If.png` | Dashboard page screenshots |
-| `SQL-Script.jpg` | Screenshot of the SQL script in SQL Server |
+| `Overview.png.jpeg`, `What-If.png.jpeg` | Dashboard page screenshots |
+| `SQL-Script.jpg.jpeg` | Screenshot of the SQL script in SQL Server |
 | `Walkthrough.mp4` | 40-second video walkthrough with English captions |
 
 ---
