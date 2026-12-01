@@ -43,7 +43,7 @@ Sales are concentrated in Classic Cars, the USA and medium deals.
 
 | File | What it is |
 |---|---|
-| `Sales Dashboard By Tableau.twbx` | The packaged Tableau workbook (open with Tableau Desktop or Tableau Public) |
+| `Tableau_Sales_Dashboard.twbx` | The packaged Tableau workbook (open with Tableau Desktop or Tableau Public) |
 | `Tableau_Dashboard.svg` | Screenshot of the Tableau sales dashboard: Total Sales 10,032,629 across 2,823 sales lines (307 distinct orders), an average of 3,554 per line, 92 customers, USA the top country at 3,627,983 and Classic Cars the top product line at 3,919,616. |
 
 ## 👤 Author
