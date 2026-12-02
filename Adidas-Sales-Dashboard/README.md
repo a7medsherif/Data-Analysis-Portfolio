@@ -139,6 +139,6 @@ The page is hidden from the tabs. It is for someone who sees a number and asks "
 
 | File | Description |
 |------|-------------|
-| `Adidas-Sales.pbix` | The Power BI report |
+| `Adidas Sales.pbix` | The Power BI report |
 | `Home.png`, `Sales.png`, `Retail.png`, `Why.png` | Dashboard page screenshots |
 | `Walkthrough.mp4` | Silent walkthrough video of the dashboard |
