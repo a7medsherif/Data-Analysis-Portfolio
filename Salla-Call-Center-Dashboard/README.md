@@ -1,4 +1,4 @@
-# 🎧 Salla Call Center Dashboard | Power BI
+# 🎧 Salla Call Center Performance Dashboard | Power BI
 
 A 4-page Power BI dashboard that monitors the performance of the Salla call center: call volumes, service quality, and agent-level results, plus a deep-dive page that explains where call abandonment comes from.
 
