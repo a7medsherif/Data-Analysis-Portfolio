@@ -1,4 +1,4 @@
-# 🛒 Hypermarket Sales Analysis | Power BI Dashboard
+# 🛒 Hypermarket Retail Sales Dashboard | Power BI Dashboard
 
 An interactive, 3-page Power BI dashboard that analyzes the sales performance of a hypermarket chain across **regions, customers, and products**. It helps management track revenue, profitability, and returns, and see which brands, stores, and customer segments drive the business.
 
