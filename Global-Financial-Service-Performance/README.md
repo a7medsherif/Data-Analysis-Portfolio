@@ -85,6 +85,7 @@ I imported the view, checked in Power Query that nothing was missing, built a Ca
 
 | File | Description |
 |------|-------------|
+| `Global Financial Service Performance.pbix` | The Power BI report (open with Power BI Desktop) |
 | `V_FACT_SERVICE_ANALYSIS.sql` | Data checks and the clean view |
 | `Overview.jpeg`, `What-If.jpeg` | Dashboard page screenshots |
 | `SQL-Script.jpeg` | Screenshot of the SQL script in SQL Server |
