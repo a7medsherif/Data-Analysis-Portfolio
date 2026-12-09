@@ -75,12 +75,12 @@ The measures cover the four KPI groups: Total Net Sales, Invoice Count, Avg Bask
 ## Dashboard pages
 
 ### 1. Home
-![Home](Home.jpg)
+![Home](Home.jpg.jpeg)
 
 The cover: the report name, the period, the invoice count, and four cards (sales, items, discounts, returns) that also work as buttons to the four pages.
 
 ### 2. Sales Overview
-![Sales](Sales.jpg)
+![Sales](Sales.jpg.jpeg)
 
 - Four KPI cards, each with the change against the previous month: Total Net Sales 3.20M, Invoice Count 4,221, Avg Basket 758.53, Return Rate 3.37%.
 - Net sales by month, with invoices per month next to it.
@@ -89,7 +89,7 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 - Slicers for group, size and month. The side menu jumps to the other pages.
 
 ### 3. Items Overview
-![Items](Items.jpg)
+![Items](Items.jpg.jpeg)
 
 - Active SKUs 747, dead stock codes 102, top item share 2.91%, units sold 18,648.
 - Top 8 items and lowest 5 items by net sales.
@@ -98,7 +98,7 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 - A table of what is left in stock, with size and pieces.
 
 ### 4. Discounts Overview
-![Discounts](Discounts.jpg)
+![Discounts](Discounts.jpg.jpeg)
 
 - Discount value 61.8K, discount rate 1.89%, 496 discounted invoices, average discount 125.
 - Discount value against net sales by month.
@@ -108,7 +108,7 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 - A table of the top discounted items with discount value, total sales and discount %.
 
 ### 5. Returns Overview
-![Returns](Returns.jpg)
+![Returns](Returns.jpg.jpeg)
 
 - Returns value 113.8K, return rate 3.37%, 171 return invoices, average return 484.
 - Returns by month, and return rate by month.
@@ -169,5 +169,5 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 |------|-------------|
 | `Cottonil Branch Sales Analysis.pbix` | the Power BI report |
 | `cottonil_clean.py` | the Python script that cleans the exports |
-| `Home.jpg`, `Sales.jpg`, `Items.jpg`, `Discounts.jpg`, `Returns.jpg` | dashboard page screenshots |
+| `Home.jpg.jpeg`, `Sales.jpg.jpeg`, `Items.jpg.jpeg`, `Discounts.jpg.jpeg`, `Returns.jpg.jpeg` | dashboard page screenshots |
 | `Walkthrough.mp4` | silent walkthrough of the report |
