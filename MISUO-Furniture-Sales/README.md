@@ -1,4 +1,4 @@
-# 🛋️ MISUO Furniture Sales & Delivery | Excel Dashboard
+# 🛋️ MISUO Furniture Sales & Delivery Dashboard | Excel Dashboard
 
 An interactive Excel dashboard built from 126 furniture order records (27 July to 14 December 2024). It compares product categories and sales platforms, and tracks delivery outcomes and on-time performance.
 
