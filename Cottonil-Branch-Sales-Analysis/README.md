@@ -167,7 +167,6 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 
 | File | Description |
 |------|-------------|
-| `Cottonil Branch Sales Analysis.pbix` | the Power BI report |
 | `cottonil_clean.py` | the Python script that cleans the exports |
 | `Home.jpg.jpeg`, `Sales.jpg.jpeg`, `Items.jpg.jpeg`, `Discounts.jpg.jpeg`, `Returns.jpg.jpeg` | dashboard page screenshots |
 | `Walkthrough.mp4` | silent walkthrough of the report |
