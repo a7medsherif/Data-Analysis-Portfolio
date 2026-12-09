@@ -5,6 +5,7 @@ Data analysis portfolio: SQL, Power BI, Tableau and Excel dashboards by Ahmed Sh
 | Project | Tool | Folder |
 |---------|------|--------|
 | Adidas Sales Dashboard | Power BI | [Adidas-Sales-Dashboard](Adidas-Sales-Dashboard) |
+| Cottonil Branch Sales Analysis | Python + Power BI | [Cottonil-Branch-Sales-Analysis](Cottonil-Branch-Sales-Analysis) |
 | Salla Call Center Dashboard | Power BI | [Salla-Call-Center-Dashboard](Salla-Call-Center-Dashboard) |
 | Hypermarket Sales Analysis | Power BI | [Hypermarket-Sales-Analysis](Hypermarket-Sales-Analysis) |
 | Global Financial Service Performance | SQL Server + Power BI | [Global-Financial-Service-Performance](Global-Financial-Service-Performance) |
