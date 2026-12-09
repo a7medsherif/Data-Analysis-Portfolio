@@ -167,7 +167,7 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 
 | File | Description |
 |------|-------------|
-| `cottonil_clean.py` | the Python script that cleans the exports |
+| [cottonil_clean.py](cottonil_clean.py) | the Python script that cleans the exports |
 | `Python-Cleaning-Code.svg` | the purchases parser from `cottonil_clean.py`, as it looks in the editor |
 | `Home.jpg.jpeg`, `Sales.jpg.jpeg`, `Items.jpg.jpeg`, `Discounts.jpg.jpeg`, `Returns.jpg.jpeg` | dashboard page screenshots |
 | `Walkthrough.mp4` | silent walkthrough of the report |
