@@ -171,3 +171,8 @@ The cover: the report name, the period, the invoice count, and four cards (sales
 | `Python-Cleaning-Code.svg` | the purchases parser from `cottonil_clean.py`, as it looks in the editor |
 | `home.jpeg`, `sales.jpeg`, `items.jpeg`, `discounts.jpeg`, `returns.jpeg` | dashboard page screenshots |
 | `Walkthrough.mp4` | silent walkthrough of the report |
+
+## 👤 Author
+
+**Ahmed Sherif** – Junior Data Analyst, Cairo
+🌐 [Portfolio](https://portfolio-ten-dun-3thjhixm23.vercel.app) | 🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-2465382a6) | 💻 [GitHub](https://github.com/a7medsherif)
