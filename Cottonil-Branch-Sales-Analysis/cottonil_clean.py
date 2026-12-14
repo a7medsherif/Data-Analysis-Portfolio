@@ -14,7 +14,7 @@ Writes:
 
 How to run:
   1. pip install pandas openpyxl
-  2. edit the three paths in SECTION 0
+  2. edit BASE_DIR in SECTION 0
   3. python cottonil_clean.py
 
 The source files are only ever read, never written to.
@@ -47,18 +47,21 @@ from openpyxl.utils import get_column_letter
 
 
 # --------------------------------------------------------------------------
-# 0a. the three paths - this is the only place you need to edit
+# 0a. BASE_DIR - this is the only place you need to edit
 # --------------------------------------------------------------------------
 
 # the folder that has the Excel files
-XLSX_DIR = r"C:\Users\ASh\OneDrive\Documents\Cottonil\Cottonil Excel Files"
+BASE_DIR = r"C:\Users\ASh\OneDrive\Documents\Cottonil"
+
+# the folder that has the Excel files
+XLSX_DIR = os.path.join(BASE_DIR, "Cottonil Excel Files")
 
 # the folder that has the exported HTML reports
 # (the one with the sub folders: المبيعات, المشتريات, جرد البضاعة ...)
-HTML_DIR = r"C:\Users\ASh\OneDrive\Documents\Cottonil"
+HTML_DIR = BASE_DIR
 
 # where the clean files go
-OUT_DIR = r"C:\Users\ASh\OneDrive\Documents\Cottonil\output"
+OUT_DIR = os.path.join(BASE_DIR, "output")
 
 # file names inside XLSX_DIR, change them only if yours are different
 SALES_FILE = "المبيعات.xlsx"
