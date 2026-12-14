@@ -142,3 +142,8 @@ The page is hidden from the tabs. It is for someone who sees a number and asks "
 | `Adidas Sales.pbix` | The Power BI report |
 | `Home.png`, `Sales.png`, `Retail.png`, `Why.png` | Dashboard page screenshots |
 | `Walkthrough.mp4` | Silent walkthrough video of the dashboard |
+
+## 👤 Author
+
+**Ahmed Sherif** – Junior Data Analyst, Cairo
+🌐 [Portfolio](https://portfolio-ten-dun-3thjhixm23.vercel.app) | 🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-2465382a6) | 💻 [GitHub](https://github.com/a7medsherif)
