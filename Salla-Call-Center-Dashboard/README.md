@@ -17,12 +17,12 @@ A 4-page Power BI dashboard that monitors the performance of the Salla call cent
 ## 📊 Dashboard Pages
 
 ### 1. Home
-![Home](Home.png)
+![Home](https://portfolio-ten-dun-3thjhixm23.vercel.app/data-analyst-portfolio/assets/images/IMG-20261210-WA0205.jpg)
 
 A landing page with navigation buttons to the **Calls Analysis** and **Agent Analysis** pages.
 
 ### 2. Calls Analysis
-![Calls Analysis](Calls_Analysis.png)
+![Calls Analysis](https://portfolio-ten-dun-3thjhixm23.vercel.app/data-analyst-portfolio/assets/images/IMG-20261210-WA0206.jpg)
 
 - **KPI cards:** Total Calls (1.74M), Handling Rate (98.7%), Abandonment Rate (1.3%), ASA (9s), and Service Level (92.3%).
 - **Total Calls by Day** and **Service Level by Day Name**.
@@ -30,14 +30,14 @@ A landing page with navigation buttons to the **Calls Analysis** and **Agent Ana
 - **Slicers:** Month and Project.
 
 ### 3. Agent Analysis
-![Agent Analysis](Agent_Analysis.png)
+![Agent Analysis](https://portfolio-ten-dun-3thjhixm23.vercel.app/data-analyst-portfolio/assets/images/IMG-20261210-WA0207.jpg)
 
 - **KPI cards:** Total Calls (1.74M), Handling Rate (98.7%), Calls Abandon (23K), ASA (9s), and Service Level (92.3%).
 - **Handled Calls by Agent**, **ASA by Agent**, and **Abandoned Calls by Agent**.
 - **Slicers:** Agent Name and Month.
 
 ### 4. Why (Abandonment Deep-Dive)
-![Why](Why.png)
+![Why](https://portfolio-ten-dun-3thjhixm23.vercel.app/data-analyst-portfolio/assets/images/IMG-20261210-WA0208.jpg)
 
 A hidden page reached from a button on the Calls Analysis page. It shows the **Abandonment Rate by Agent** and a **Decomposition Tree** that breaks Total Abandon down by Agent, Month, and Day.
 
@@ -92,7 +92,6 @@ A hidden page reached from a button on the Calls Analysis page. It shows the **A
 | File | Description |
 |------|-------------|
 | `Salla_Dashboard.pbix` | The Power BI report (open with Power BI Desktop) |
-| `Home.png`, `Calls_Analysis.png`, `Agent_Analysis.png`, `Why.png` | Dashboard page screenshots |
 
 ---
 
@@ -100,3 +99,5 @@ A hidden page reached from a button on the Calls Analysis page. It shows the **A
 
 **Ahmed Sherif** – Junior Data Analyst, Cairo
 🌐 [Portfolio](https://portfolio-ten-dun-3thjhixm23.vercel.app) | 🔗 [LinkedIn](https://www.linkedin.com/in/ahmed-sherif-2465382a6) | 💻 [GitHub](https://github.com/a7medsherif)
+
+The four page screenshots above are served from the portfolio site.
