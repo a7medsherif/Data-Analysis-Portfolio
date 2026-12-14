@@ -16,7 +16,7 @@ A Tableau dashboard built from a sales sheet of 2,823 sales lines (6 January 200
 
 ## 🛠️ What I Did
 
-- Built an interactive Tableau dashboard with 5 worksheets: sales by country, deal size, top products and yearly trend.
+- Built an interactive Tableau dashboard with 5 worksheets: a KPI cards sheet, sales by country, deal size, top products and yearly trend.
 - Total sales across the 2,823 sales lines: **10.03M**.
 
 ---
