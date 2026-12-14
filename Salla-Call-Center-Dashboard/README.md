@@ -62,7 +62,7 @@ A hidden page reached from a button on the Calls Analysis page. It shows the **A
 - **Thursday** is the busiest day (287K calls) and **Friday** the quietest (228K).
 - Service Level is best on **Monday (98.6%)** and weakest on **Saturday (87.3%)** and **Thursday (87.4%)**. The busiest day is also among the weakest, which points to a staffing opportunity.
 - **Dina** handled the most calls (172K) and **Nour** the fewest (34K).
-- **Dina** has the longest average speed of answer (18s), ahead of Youssef (17.4s) and Huda (15.4s).
+- **Youssef** has the longest average speed of answer (23s), then Dina (17s) and Fatma (15s).
 - Across the three months, **Huda** has the highest abandonment rate (3.0%), then Youssef (2.8%) and Dina (2.6%). In March, when abandonment peaked, the worst three were Youssef (7.0%), Huda (4.2%) and Rania (4.1%).
 
 ---
